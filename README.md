@@ -1,7 +1,7 @@
  # Open Source Audit — Python
 
 **Course:** Open Source Software Technologies  
-**Institute:** VITyarthi  
+**Institute:** VIT Bhopal
 **Student Name:** Debadrita Pal 
 **Roll Number:** 24BCE10579 
 **GitHub:** https://github.com/DebTheDevV/oss-audit-24BCE10579
@@ -192,7 +192,7 @@ cat manifesto_$(whoami).txt
 
 ---
 
-## 📜 License
+## License
 
 This project is submitted as coursework for the Open Source Software Technologies course of VITyarthi at VIt Bhopal.  
 The shell scripts are original work by `Debadrita Pal` (`[24BCE10579]`).
