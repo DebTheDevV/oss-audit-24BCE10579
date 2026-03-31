@@ -1,15 +1,19 @@
 #!/bin/bash
+# ============================================================
 # Script 3: Disk and Permission Auditor
-# Author: Debadrita Pal | Course: Open Source Software
+# Author: Debadrita Pal| Course: Open Source Software
 
-# --- Array of Linux system directories to audit ---
+# --- Array of important Linux system directories to audit ---
 DIRS=("/etc" "/var/log" "/home" "/usr/bin" "/tmp" "/usr/lib")
 
-echo "DISK AND PERMISSION AUDITOR"
-echo "Run at: $(date '+%Y-%m-%d %H:%M:%S')"
+echo "========================================================"
+echo "         DISK AND PERMISSION AUDITOR"
+echo "  Run at: $(date '+%Y-%m-%d %H:%M:%S')"
+echo "========================================================"
 echo ""
 printf "  %-18s %-12s %-20s %-6s\n" "DIRECTORY" "SIZE" "PERMISSIONS" "OWNER"
-echo " 
+echo "  ---------------------------------------------------------------"
+
 # --- for loop: iterate over each directory in the DIRS array ---
 for DIR in "${DIRS[@]}"; do
 
@@ -37,7 +41,9 @@ for DIR in "${DIRS[@]}"; do
 done
 
 echo ""
+echo "--------------------------------------------------------"
 echo "  PYTHON DIRECTORIES ON THIS SYSTEM"
+echo "--------------------------------------------------------"
 echo ""
 
 # --- Check Python-specific directories ---
@@ -77,4 +83,6 @@ if [ $FOUND -eq 0 ]; then
     python3 -c "import sys; [print('  ' + p) for p in sys.path if p]" 2>/dev/null \
         || echo "  python3 not found — install with: sudo apt install python3"
 fi
+
+echo "========================================================"
 
